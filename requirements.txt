@@ -1,0 +1,7 @@
+# Acetool Skill Dependencies
+
+# Required
+httpx>=0.24.0
+
+# Optional (for TOML config file support)
+toml>=0.10.0
